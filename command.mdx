@@ -1,0 +1,83 @@
+# Scraper Commands
+
+## Product Hunt
+
+Default output:
+
+```bash
+python3 producthunt.py --year 2026 --month 4 --day 15 --limit 10 --use-cloudscraper --output producthunt.json
+```
+
+Top 1:
+
+```bash
+python3 producthunt.py --year 2026 --month 4 --day 15 --limit 1 --use-cloudscraper --output producthunt.json
+```
+
+Top 5:
+
+```bash
+python3 producthunt.py --year 2026 --month 4 --day 15 --limit 5 --use-cloudscraper --output producthunt.json
+```
+
+Top 15:
+
+```bash
+python3 producthunt.py --year 2026 --month 4 --day 15 --limit 15 --use-cloudscraper --output producthunt.json
+```
+
+Direct URL:
+
+```bash
+python3 producthunt.py --url https://www.producthunt.com/leaderboard/daily/2026/4/15 --limit 10 --use-cloudscraper --output producthunt.json
+```
+
+Preview in terminal:
+
+```bash
+python3 producthunt.py --year 2026 --month 4 --day 15 --limit 3 --use-cloudscraper --output -
+```
+
+List page only:
+
+```bash
+python3 producthunt.py --year 2026 --month 4 --day 15 --limit 10 --use-cloudscraper --skip-details --output producthunt.json
+```
+
+## Toolify
+
+Default output:
+
+```bash
+python3 toolify.py --limit 10 --output toolify.json
+```
+
+Skip sponsored:
+
+```bash
+python3 toolify.py --limit 10 --skip-sponsored --output toolify.json
+```
+
+Top 1 non-sponsored:
+
+```bash
+python3 toolify.py --limit 1 --skip-sponsored --output toolify.json
+```
+
+Top 5 non-sponsored:
+
+```bash
+python3 toolify.py --limit 5 --skip-sponsored --output toolify.json
+```
+
+Preview in terminal:
+
+```bash
+python3 toolify.py --limit 3 --skip-sponsored --output -
+```
+
+List page only:
+
+```bash
+python3 toolify.py --limit 10 --skip-sponsored --skip-details --output toolify.json
+```
